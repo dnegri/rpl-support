@@ -1,0 +1,28 @@
+name: Request
+description: A feature, an input option, an output or a document you need.
+labels: [request]
+body:
+  - type: dropdown
+    id: code
+    attributes:
+      label: Code
+      options: [CROMA, HYBRID, SPHINCS, more than one / not sure]
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: What you need
+      description: What should the code do, read or write?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The calculation or analysis it is for, and how you work around it today.
+  - type: input
+    id: version
+    attributes:
+      label: Version you use
+      placeholder: "SPHINCS 0.9.8"
